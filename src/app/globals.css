@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #131f24;
+  --foreground: #ffffff;
+  --primary: #58cc02;
+  --primary-dark: #46a302;
+  --secondary: #1cb0f6;
+  --danger: #ff4b4b;
+  --card-bg: #223843;
+  --bg-light: #1a2c34;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Nunito', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(88, 204, 2, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(88, 204, 2, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse 2s infinite;
 }
