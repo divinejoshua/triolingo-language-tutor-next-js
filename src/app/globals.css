@@ -1,14 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #131f24;
-  --foreground: #ffffff;
-  --primary: #58cc02;
-  --primary-dark: #46a302;
-  --secondary: #1cb0f6;
-  --danger: #ff4b4b;
-  --card-bg: #223843;
-  --bg-light: #1a2c34;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card-bg: #f5f5f5;
+  --border: #e0e0e0;
+  --muted: #666666;
 }
 
 body {
@@ -20,10 +17,10 @@ body {
 
 @keyframes pulse {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(88, 204, 2, 0.4);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
   }
   50% {
-    box-shadow: 0 0 30px rgba(88, 204, 2, 0.6);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
   }
 }
 

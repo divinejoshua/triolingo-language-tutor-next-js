@@ -94,8 +94,8 @@ export default function LessonPage() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-2xl font-bold mb-4">Lesson not found</h1>
-          <Link href="/" className="text-[#1cb0f6] hover:underline">
+          <h1 className="text-2xl font-bold mb-4 text-white">Lesson not found</h1>
+          <Link href="/" className="text-[#888] hover:text-white hover:underline">
             Go back home
           </Link>
         </div>
@@ -114,18 +114,18 @@ export default function LessonPage() {
           <div className="text-7xl mb-4">
             {lessonCompleted ? '🎉' : '💔'}
           </div>
-          <h2 className="text-3xl font-extrabold mb-8">
+          <h2 className="text-3xl font-extrabold mb-8 text-white">
             {lessonCompleted ? 'Lesson Complete!' : 'Out of Hearts!'}
           </h2>
 
           <div className="flex justify-center gap-12 mb-8">
             <div className="text-center">
-              <p className="text-3xl font-extrabold text-[#58cc02]">+{xpEarned}</p>
-              <p className="text-[#777] text-sm">XP</p>
+              <p className="text-3xl font-extrabold text-white">+{xpEarned}</p>
+              <p className="text-[#888] text-sm">XP</p>
             </div>
             <div className="text-center">
-              <p className="text-3xl font-extrabold text-[#58cc02]">{accuracy}%</p>
-              <p className="text-[#777] text-sm">Accuracy</p>
+              <p className="text-3xl font-extrabold text-white">{accuracy}%</p>
+              <p className="text-[#888] text-sm">Accuracy</p>
             </div>
           </div>
 
@@ -136,7 +136,7 @@ export default function LessonPage() {
               }
               router.push(`/learn/${languageKey}`);
             }}
-            className="bg-[#58cc02] hover:bg-[#46a302] text-white font-bold py-4 px-8 rounded-xl text-lg uppercase tracking-wider shadow-[0_4px_0_#46a302] active:shadow-[0_2px_0_#46a302] active:translate-y-[2px] transition-all"
+            className="bg-white hover:bg-[#eee] text-black font-bold py-4 px-8 rounded-xl text-lg uppercase tracking-wider shadow-[0_4px_0_#888] active:shadow-[0_2px_0_#888] active:translate-y-[2px] transition-all"
           >
             Continue
           </button>
@@ -155,14 +155,14 @@ export default function LessonPage() {
               router.push(`/learn/${languageKey}`);
             }
           }}
-          className="text-[#777] hover:text-white text-2xl transition-colors"
+          className="text-[#888] hover:text-white text-2xl transition-colors"
         >
           ✕
         </button>
 
         <ProgressBar current={currentQuestionIndex} total={totalQuestions} />
 
-        <div className="flex items-center gap-1 font-bold">
+        <div className="flex items-center gap-1 font-bold text-white">
           <span className="text-xl">❤️</span>
           <span>{hearts}</span>
         </div>
@@ -181,7 +181,7 @@ export default function LessonPage() {
       </main>
 
       {/* Footer */}
-      <footer className="fixed bottom-0 left-0 right-0 p-4 md:p-6 bg-[#131f24]">
+      <footer className="fixed bottom-0 left-0 right-0 p-4 md:p-6 bg-black">
         <div className="max-w-xl mx-auto">
           {gameState === 'playing' ? (
             <button
@@ -190,8 +190,8 @@ export default function LessonPage() {
               className={`
                 w-full py-4 rounded-xl text-lg font-bold uppercase tracking-wider transition-all
                 ${selectedAnswer !== null
-                  ? 'bg-[#58cc02] hover:bg-[#46a302] text-white shadow-[0_4px_0_#46a302] active:shadow-[0_2px_0_#46a302] active:translate-y-[2px]'
-                  : 'bg-[#3c3c3c] text-[#777] cursor-not-allowed shadow-[0_4px_0_#2a2a2a]'
+                  ? 'bg-white hover:bg-[#eee] text-black shadow-[0_4px_0_#888] active:shadow-[0_2px_0_#888] active:translate-y-[2px]'
+                  : 'bg-[#333] text-[#666] cursor-not-allowed shadow-[0_4px_0_#222]'
                 }
               `}
             >
@@ -200,7 +200,7 @@ export default function LessonPage() {
           ) : (
             <button
               onClick={handleContinue}
-              className="w-full py-4 rounded-xl text-lg font-bold uppercase tracking-wider bg-[#58cc02] hover:bg-[#46a302] text-white shadow-[0_4px_0_#46a302] active:shadow-[0_2px_0_#46a302] active:translate-y-[2px] transition-all"
+              className="w-full py-4 rounded-xl text-lg font-bold uppercase tracking-wider bg-white hover:bg-[#eee] text-black shadow-[0_4px_0_#888] active:shadow-[0_2px_0_#888] active:translate-y-[2px] transition-all"
             >
               Continue
             </button>

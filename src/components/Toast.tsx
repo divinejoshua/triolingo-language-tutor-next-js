@@ -26,7 +26,7 @@ export default function Toast({ message, type, onClose, duration = 2000 }: Toast
       className={`
         fixed bottom-0 left-0 right-0 p-6 text-center font-bold text-xl
         transition-transform duration-300 z-50
-        ${type === 'correct' ? 'bg-[#58cc02]' : 'bg-[#ff4b4b]'}
+        ${type === 'correct' ? 'bg-white text-black' : 'bg-[#333] text-white'}
         ${isVisible ? 'translate-y-0' : 'translate-y-full'}
       `}
     >

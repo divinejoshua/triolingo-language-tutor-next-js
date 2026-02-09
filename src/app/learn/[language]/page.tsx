@@ -29,7 +29,7 @@ export default function LanguagePage() {
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-2xl font-bold mb-4">Language not found</h1>
-          <Link href="/" className="text-[#1cb0f6] hover:underline">
+          <Link href="/" className="text-[#888] hover:text-white hover:underline">
             Go back home
           </Link>
         </div>
@@ -64,13 +64,13 @@ export default function LanguagePage() {
       <main className="max-w-2xl mx-auto px-4 py-8">
         <button
           onClick={() => router.push('/')}
-          className="text-[#1cb0f6] font-semibold mb-6 hover:text-white transition-colors"
+          className="text-[#888] font-semibold mb-6 hover:text-white transition-colors"
         >
           ← Back
         </button>
 
         <div className="flex justify-between items-center mb-8">
-          <h2 className="text-3xl font-extrabold">{language.name}</h2>
+          <h2 className="text-3xl font-extrabold text-white">{language.name}</h2>
 
           {/* Progress Ring */}
           <div className="relative w-[70px] h-[70px]">
@@ -80,7 +80,7 @@ export default function LanguagePage() {
                 cy="50"
                 r="45"
                 fill="none"
-                stroke="#223843"
+                stroke="#333"
                 strokeWidth="8"
               />
               <circle
@@ -88,7 +88,7 @@ export default function LanguagePage() {
                 cy="50"
                 r="45"
                 fill="none"
-                stroke="#58cc02"
+                stroke="#fff"
                 strokeWidth="8"
                 strokeLinecap="round"
                 strokeDasharray={`${2 * Math.PI * 45}`}
@@ -96,7 +96,7 @@ export default function LanguagePage() {
                 className="transition-all duration-500"
               />
             </svg>
-            <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-bold text-sm">
+            <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-bold text-sm text-white">
               {progressPercentage}%
             </span>
           </div>

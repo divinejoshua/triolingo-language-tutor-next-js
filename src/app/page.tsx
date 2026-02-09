@@ -11,10 +11,10 @@ export default function Home() {
 
       <main className="max-w-4xl mx-auto px-4 py-8">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-4 bg-gradient-to-r from-[#58cc02] to-[#1cb0f6] bg-clip-text text-transparent">
+          <h1 className="text-4xl md:text-5xl font-extrabold mb-4 text-black">
             Learn African Languages
           </h1>
-          <p className="text-[#777] text-lg">
+          <p className="text-[#666] text-lg">
             Master Yoruba, Igbo, Hausa, Bini, Eka, and Esan through fun, bite-sized lessons
           </p>
         </div>
