@@ -94,8 +94,8 @@ export default function LessonPage() {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-2xl font-bold mb-4 text-white">Lesson not found</h1>
-          <Link href="/" className="text-[#888] hover:text-white hover:underline">
+          <h1 className="text-2xl font-bold mb-4 text-black">Lesson not found</h1>
+          <Link href="/" className="text-[#888] hover:text-black hover:underline">
             Go back home
           </Link>
         </div>
@@ -114,17 +114,17 @@ export default function LessonPage() {
           <div className="text-7xl mb-4">
             {lessonCompleted ? '🎉' : '💔'}
           </div>
-          <h2 className="text-3xl font-extrabold mb-8 text-white">
+          <h2 className="text-3xl font-extrabold mb-8 text-black">
             {lessonCompleted ? 'Lesson Complete!' : 'Out of Hearts!'}
           </h2>
 
           <div className="flex justify-center gap-12 mb-8">
             <div className="text-center">
-              <p className="text-3xl font-extrabold text-white">+{xpEarned}</p>
+              <p className="text-3xl font-extrabold text-black">+{xpEarned}</p>
               <p className="text-[#888] text-sm">XP</p>
             </div>
             <div className="text-center">
-              <p className="text-3xl font-extrabold text-white">{accuracy}%</p>
+              <p className="text-3xl font-extrabold text-black">{accuracy}%</p>
               <p className="text-[#888] text-sm">Accuracy</p>
             </div>
           </div>
@@ -155,14 +155,14 @@ export default function LessonPage() {
               router.push(`/learn/${languageKey}`);
             }
           }}
-          className="text-[#888] hover:text-white text-2xl transition-colors"
+          className="text-[#888] hover:text-black text-2xl transition-colors"
         >
           ✕
         </button>
 
         <ProgressBar current={currentQuestionIndex} total={totalQuestions} />
 
-        <div className="flex items-center gap-1 font-bold text-white">
+        <div className="flex items-center gap-1 font-bold text-black">
           <span className="text-xl">❤️</span>
           <span>{hearts}</span>
         </div>

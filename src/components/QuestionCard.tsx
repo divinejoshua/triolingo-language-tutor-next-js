@@ -20,14 +20,14 @@ export default function QuestionCard({
 
     if (!isAnswered) {
       if (selectedAnswer === index) {
-        return `${baseClass} border-white bg-[rgba(255,255,255,0.1)]`;
+        return `${baseClass} border-black bg-[rgba(0,0,0,0.1)]`;
       }
-      return `${baseClass} border-[#333] hover:border-white`;
+      return `${baseClass} border-[#333] hover:border-black`;
     }
 
     // Answered state
     if (index === question.correct) {
-      return `${baseClass} border-white bg-[rgba(255,255,255,0.2)]`;
+      return `${baseClass} border-black bg-[rgba(0,0,0,0.1)]`;
     }
     if (selectedAnswer === index && index !== question.correct) {
       return `${baseClass} border-[#666] bg-[rgba(100,100,100,0.2)]`;
@@ -40,10 +40,10 @@ export default function QuestionCard({
       <p className="text-[#888] text-sm uppercase tracking-wider mb-2">
         Choose the correct answer
       </p>
-      <p className="text-2xl font-bold mb-8 text-white">{question.prompt}</p>
+      <p className="text-2xl font-bold mb-8 text-black">{question.prompt}</p>
 
       {question.word && (
-        <p className="text-4xl font-extrabold text-white mb-2">
+        <p className="text-4xl font-extrabold text-black mb-2">
           {question.word}
         </p>
       )}
